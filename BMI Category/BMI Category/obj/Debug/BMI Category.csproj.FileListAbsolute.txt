@@ -1,0 +1,20 @@
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\bin\Debug\BMI Category.exe.config
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\bin\Debug\BMI Category.exe
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\bin\Debug\BMI Category.pdb
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.csproj.AssemblyReference.cache
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI_Category.Form1.resources
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI_Category.Properties.Resources.resources
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.csproj.GenerateResource.cache
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.csproj.CoreCompileInputs.cache
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.exe
+C:\Users\aaron\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.pdb
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\bin\Debug\BMI Category.exe.config
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\bin\Debug\BMI Category.exe
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\bin\Debug\BMI Category.pdb
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.csproj.AssemblyReference.cache
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI_Category.Form1.resources
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI_Category.Properties.Resources.resources
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.csproj.GenerateResource.cache
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.csproj.CoreCompileInputs.cache
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.exe
+G:\OneDrive\Documents\School\YEAR 3\SPRING 2024\ECE 2310\BMI Category\BMI Category\obj\Debug\BMI Category.pdb
